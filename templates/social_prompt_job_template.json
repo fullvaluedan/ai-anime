@@ -1,0 +1,44 @@
+{
+  "slug": "charA-vs-charB-theme",
+  "source": "./clip_en_sub_bgm.mp4",
+  "output_dir": "./social_prompt_out",
+  "video_output": "SHORT_charA_vs_charB_theme.mp4",
+  "cover_output": "COVER_charA_vs_charB_theme.png",
+  "zip_output": "PACK_charA_vs_charB_theme.zip",
+  "packaging_md": "./social_prompt_out/READY-TO-POST-PACKAGING.md",
+  "video": {
+    "duration": 30.0,
+    "subhead_html": "1 prompt &nbsp;&middot;&nbsp; 6 shots &nbsp;&middot;&nbsp; 4 sheets",
+    "headline_html": "CHAR A VS <span class=\"acc\">CHAR B</span>",
+    "video_model": "Anime Studio (480p)",
+    "image_label": "Cast + Prop Sheets",
+    "image_value": "Anime Cast & Assets",
+    "credits_start": 7.0,
+    "credits_end": 37.0,
+    "keyword": "FIGHT",
+    "cta_sub": "Exact Prompt + Sheet Links Inside",
+    "blocks": [
+      "<span class=\"tok-shot\">SOUND.</span> No music. &lt;ambient tone, 2-3 action-caused sfx&gt;.",
+      "<span class=\"tok-shot\">REFERENCES.</span> <span class=\"tok-ref\">@image1</span> &lt;Char A&gt;. <span class=\"tok-ref\">@image2</span> &lt;Char B&gt;. <span class=\"tok-ref\">@image3</span> &lt;Prop&gt;. <span class=\"tok-ref\">@image4</span> &lt;Companion&gt;. &lt;Setting with L/C/R landmarks&gt;.",
+      "<span class=\"tok-shot\">PREMISE.</span> &lt;duration&gt;-second comedic-action anime fight (omit 'PREMISE.' label in raw API prompt): &lt;objective, obstacle, dramatic turn&gt;.",
+      "<span class=\"tok-shot\">CHARACTERS.</span> &lt;Char A (@image1, left, voice, prop state)&gt;. &lt;Char B (@image2, right, voice, prop state)&gt;.",
+      "<span class=\"tok-shot\">EDITING.</span> Keep exactly &lt;5-6 / 7-8&gt; shots (4-7s each). Frame 1 mid-action; peak-impact ending. Single-axis moves, hard cuts. Center-third safe.",
+      "<span class=\"tok-shot\">LOOK.</span> Modern TV anime cel style matching <span class=\"tok-ref\">@image1</span> and <span class=\"tok-ref\">@image2</span>. Clean flat cel fills, one shadow tone. Impact frames on Shot &lt;#&gt; only.",
+      "<span class=\"tok-shot\">SHOT 1 (0-5.0s)</span> &lt;Framing + action-first opening, spoken line in&gt; <span class=\"tok-quote\">\"...\"</span>",
+      "<span class=\"tok-shot\">SHOT 2 (5.0-10.0s)</span> &lt;Expand all remaining shots as separate blocks and increment beat block_idx&gt;",
+      "<span class=\"tok-shot\">TALK.</span> Japanese dialogue with accurate lip sync in Shots &lt;list&gt;; no captions or subtitles."
+    ],
+    "beats": [
+      { "t": 0.0, "block_idx": 6, "label": "01 / 06 · OPENING CLASH" },
+      { "t": 5.0, "block_idx": 7, "label": "02 / 06 · CLOSE-UP" }
+    ],
+    "captions": []
+  },
+  "cover": {
+    "ts": 12.5,
+    "eyebrow_html": "ANIME STUDIO<span class=\"sep\">&middot;</span><span class=\"cr\">37 CREDITS</span>",
+    "headline_html": "CHAR A VS <span class=\"acc\">CHAR B</span>",
+    "keyword": "FIGHT",
+    "cta_sub": "1 prompt · 6 shots · 4 sheets"
+  }
+}

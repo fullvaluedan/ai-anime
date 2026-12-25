@@ -1,0 +1,18 @@
+# Python / local artifacts
+__pycache__/
+*.py[cod]
+*.wav
+*.mp4
+*.mkv
+*.mov
+*.zip
+*.srt
+*.ass
+.env
+.env.*
+*.key
+*.pem
+scratch/
+output/
+.DS_Store
+Thumbs.db

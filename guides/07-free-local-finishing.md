@@ -1,8 +1,20 @@
 # Guide 07 — Free Local Finishing (0 Extra Credits)
 
-Never spend extra AI video credits on subtitles, music, or vertical formatting. Run all three locally with the Python scripts inside [`scripts/`](../scripts/).
+Never spend extra AI video credits on tightening, sound effects, subtitles, music, or vertical formatting. Run the full **post-approval polish pass** on your own computer once you're happy with the rough cut.
 
 **Prerequisites:** `ffmpeg` + `ffprobe` on PATH, Python 3.10+, `faster-whisper`, and `yt-dlp` (optional if passing a local `--music-file`).
+
+---
+
+## Step 0 — Frame-by-Frame Cut-on-Action Tightening (After Rough Cut Approval)
+
+AI anime renders often linger 0.5–1.5s too long before or after a beat. Once the rough cut is approved, tighten it frame-by-frame before adding music or subtitles:
+
+1. **Map exact shot cuts:** Run `ffmpeg -i clip.mp4 -vf "select='gt(scene,0.28)',showinfo" -f null -` to list every cut timestamp.
+2. **Cut on action, never linger:** Trim dead lead-ins and frozen tails across every shot (typically tightening a 60s rough cut down to a punchy **45–48s**).
+3. **Clean internal joins:** Add a `10 ms` audio fade to both ends of every piece (`afade=t=in:d=0.01` at the start, `afade=t=out:st=<length minus 0.01>:d=0.01` at the end) before concatenating so there are zero audio clicks.
+
+Want your AI to do it? The prompt is in [the free sample fight](../case-studies/roshi-vs-bang/#fixing-it-in-the-edit).
 
 ---
 
@@ -58,9 +70,14 @@ Spot-check 3 burned frames visually before moving on.
 
 ---
 
-## Step 3 — Show-Matched Ducked Battle Music (`-14.0 LUFS`)
+## Step 3 — Show-Matched Music, Hard-Cut Comedy Silence & Custom SFX (`-14.0 LUFS`)
 
-Match the OST to the featured anime universe (e.g., *One Punch Man - Peaceful Days* for Saitama vs. Kazuma, *One Piece* battle theme for Kazuma vs. Usopp). The script automatically ducks music under Japanese speech and SFX (`sidechaincompress`), normalizes to **`-14.0 LUFS`** (`48 kHz` stereo `192k` AAC), and copies video untouched (`-c:v copy`):
+Match the OST to the featured anime universe and tone (e.g., *One Punch Man - Peaceful Days* for playful city/slice-of-life comedy, *One Piece* battle theme for Kazuma vs. Usopp):
+
+- **Hard-cut silence for comedy:** On sudden freeze-frames, aura-kills, or deadpan punchlines, **hard-cut the music (`30 ms` fade) to dead silence** instead of letting it play over the joke.
+- **Custom frame-timed SFX:** Layer missing signature sound effects (such as a crisp metallic toaster-oven *DING!* placed at the exact millisecond a freeze-frame triggers) on top of the native SFX track.
+- **Watch for music claims:** songs from a real anime are copyrighted. YouTube and TikTok can claim, mute or block the video. Use music you have the rights to if you plan to earn from it.
+- **Loudness & ducking:** Duck music under speech + SFX (`sidechaincompress`), normalize the final mix to **`-14.0 LUFS`** (`48 kHz` stereo `192k` AAC), and copy video untouched (`-c:v copy`):
 
 ```bash
 python scripts/mix_bgm.py \

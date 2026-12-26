@@ -70,7 +70,7 @@ Keep fighters sharp by building empty, clean backgrounds you can reuse across ep
 - [`04-prompting-anime-studio.md`](guides/04-prompting-anime-studio.md) — Official 8-block prompt structure, `4–7s` pacing, Japanese audio, `draft_job_id` upgrade, viral TikTok benchmarks
 - [`05-cinematography-and-closeups.md`](guides/05-cinematography-and-closeups.md) — Close-Up Quota, shot-scale ladder, show grammars, 180° axis, 9:16 center-third safety, live failure archive
 - [`06-3-reviewer-audit-and-preflight.md`](guides/06-3-reviewer-audit-and-preflight.md) — 3-reviewer scoring rubric (`≥ 8/10`) + hard-stop binary pre-flight gate
-- [`07-free-local-finishing.md`](guides/07-free-local-finishing.md) — Synced English subtitles, 1-frame approval gate, `-14.0 LUFS` ducked OST, 9:16 Short packaging
+- [`07-free-local-finishing.md`](guides/07-free-local-finishing.md) — Cut the slow shots, synced English subtitles, 1-frame approval gate, `-14.0 LUFS` ducked OST, 9:16 Short packaging
 
 ### Copy-Paste Templates ([`templates/`](templates/))
 - [`anime_studio_prompt_template.md`](templates/anime_studio_prompt_template.md) — Clean 8-block prompt skeleton
@@ -83,7 +83,8 @@ Keep fighters sharp by building empty, clean backgrounds you can reuse across ep
 - [`mix_bgm.py`](scripts/mix_bgm.py) — Sidechain-ducked OST mixer normalized to `-14.0 LUFS` (`-c:v copy`)
 
 ### Real Case Studies ([`case-studies/`](case-studies/))
-Full logged prompts, audit scorecards, blocked take post-mortems, and outputs across 6 projects:
+Full logged prompts, audit scorecards, blocked take post-mortems, and outputs across 7 projects:
+- **[One Per Customer: Master Roshi vs. Bang](case-studies/roshi-vs-bang/)**: the fight from the full YouTube video. The version that broke, the version that worked, every prompt, and the 157.75 credits it cost
 - **[Saitama vs. Kazuma](case-studies/saitama-vs-kazuma/)** — 10s English voice test, 20s draft, 30s grocery coupon, **40s grilled skewer (`1080p` Finalize)**
 - **[Kazuma vs. Usopp](case-studies/kazuma-vs-usopp/)** — 30s Market Square (passed), Pirate Tavern (blocked analysis), Village Market (blocked analysis), 2×15s stochastic proof, **45s cabbage slapstick (final)**
 - **[Nami vs. Aqua](case-studies/nami-vs-aqua/)** — Beach 30s v1 + 4/10 audit, 2×15s re-edit failure analysis, **30s v2 Official Rebuild (10 / 9.9 / 10)**

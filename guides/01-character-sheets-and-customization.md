@@ -24,6 +24,12 @@ In our 5-second text-only test (`examples/tests/saitama_vs_vegeta_5s_text_only_c
 
 ---
 
+### Make the whole sheet in Gemini
+
+You can also make a new character for 0 Higgsfield credits. Give Gemini 2 pictures: a finished white-background sheet for the layout and style, and a clear picture of your character for the face, hair and body. Then check the eyes, facial hair, glasses and height in every view. The video copies any mistake on the sheet.
+
+---
+
 ## 3. Customize Outfits & Logos for 0 Higgsfield Credits (Gemini Nano Banana)
 
 Once you have **one** clean turnaround sheet with locked pose, proportions, and face, take it directly into **Gemini Nano Banana** to create alternate outfits, parody logos, glasses, and accessories for **0 Higgsfield credits**.

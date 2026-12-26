@@ -47,6 +47,14 @@ Earlier tests tried cramming `1.5–2.2s` micro-cuts into 15–30s clips, which 
 - **`35–40s`:** ~7–8 shots *(recommended when standalone establishing CUs for both leads + 3+ exchanges are needed)*
 - **`45s`:** ~8–9 shots
 
+**Shorter shots can work if each one does less.** Our [free sample fight](../case-studies/roshi-vs-bang/) ran 10 shots in 30 seconds and came out clean. The version before it ran at almost the same speed and fell apart. What changed:
+
+- **1 attack, 1 answer and 1 result per shot.** Name the hand and where it goes.
+- **No tiny prop held through the whole fight.** Drop it in the first 7 to 10 seconds so their hands are free.
+- **Ask for `Solid, countable hands`** in the LOOK block.
+- **1 big moving thing at a time.** A wave of 100 shopping carts turns to mud.
+- **End each shot with a cut cue**, like `Cut on the jump.`
+
 **Japanese morae timing:** Keep spoken lines at **`≤ 6–7 morae/sec`** with ~0.3s breathing room, delivered **mid-motion**. Cut dialogue down to **5–7 short lines** total and keep **zero lines after the climax blow** so punchlines and aftermath hit cleanly.
 
 ---

@@ -71,9 +71,11 @@ Keep fighters sharp by building empty, clean backgrounds you can reuse across ep
 - [`05-cinematography-and-closeups.md`](guides/05-cinematography-and-closeups.md) — Close-Up Quota, shot-scale ladder, show grammars, 180° axis, 9:16 center-third safety, live failure archive
 - [`06-3-reviewer-audit-and-preflight.md`](guides/06-3-reviewer-audit-and-preflight.md) — 3-reviewer scoring rubric (`≥ 8/10`) + hard-stop binary pre-flight gate
 - [`07-free-local-finishing.md`](guides/07-free-local-finishing.md) — Cut the slow shots, synced English subtitles, 1-frame approval gate, `-14.0 LUFS` ducked OST, 9:16 Short packaging
+- [`08-director-mode-fast-action.md`](guides/08-director-mode-fast-action.md) — **Director Mode (`kling_4_5_preview`, `prompt_mode: "director"`) vs. Anime Studio**, API/MCP access disclosure, `16:9` `40% / 60%` Master Blueprint Sheet, `1.5–2.0s` depth cuts, and `"suspended micro-beat"` dodges
 
 ### Copy-Paste Templates ([`templates/`](templates/))
-- [`anime_studio_prompt_template.md`](templates/anime_studio_prompt_template.md) — Clean 8-block prompt skeleton
+- [`anime_studio_prompt_template.md`](templates/anime_studio_prompt_template.md) — Clean 8-block prompt skeleton (Anime Studio guided UI)
+- [`director_mode_prompt_template.md`](templates/director_mode_prompt_template.md) — Universal 8-block Kling 4.5 Director Mode fast-action prompt template (`1.5–2.0s` cuts + `16:9` Blueprint Sheet)
 - [`prompt_log_template.md`](templates/prompt_log_template.md) — Full project log with Gate A & Gate B checklists
 - [`social_prompt_job_template.json`](templates/social_prompt_job_template.json) — 9:16 vertical Short config template
 

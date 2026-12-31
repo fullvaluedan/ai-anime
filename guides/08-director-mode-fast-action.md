@@ -2,7 +2,7 @@
 
 **Anime Studio (`animation_studio_video`) is great if you don't know what you're writing** - you drop in loose character sheets and an idea, and a built-in AI helper rewrites your scene and packs its own internal reference sheet.
 
-**If you DO know what you're writing, Director Mode (`kling_4_5_preview` with `prompt_mode: "director"`) is better for fast-paced action** because it skips that middleman and sends your detailed shot-by-shot prompt straight to Kling 4.5 untouched. Even then, **getting broadcast-level action still depends on feeding it the right blueprint**.
+**If you DO know what you're writing, Director Mode (`kling_4_5_preview` with `prompt_mode: "director"`) is better for fast-paced action** because you write every shot yourself and Anime Studio doesn't rewrite it. We can't see what Higgsfield does with the prompt after that, but in our tests with a sheet as the first frame, the cuts landed within `0.02s` of the times we wrote. It can still add small things you didn't ask for. Even then, **getting broadcast-level action still depends on feeding it the right blueprint**.
 
 ---
 
@@ -31,11 +31,26 @@
 
 | Access Route | Model & Settings | Supports `16:9` Blueprint Start Frame + Director Mode Together? | Cost (Checked Dec 29, 2026) |
 | --- | --- | --- | --- |
-| **Connected AI App (MCP) or API** *(Antigravity, Claude, ChatGPT, Cursor connected to Higgsfield MCP)* | `model: "kling_4_5_preview"`, `prompt_mode: "director"`, `medias: [{"role": "start_image", "value": "<16:9_blueprint_sheet>"}]` | **Yes (Full Broadcast Workflow)** - sends Frame 0 Blueprint + Director Mode straight to Kling 4.5 | **`1.0 cr/s`** (`480p` Draft) / **`2.5 cr/s`** (`1080p` Finalize) |
-| **Higgsfield Website (`Video -> Kling 4.5 Preview`)** | Left panel splits **Frames** (`Start frame`) and **Reference** (`@image1..10`, where the `Director / Precision` switch lives) | **Partial Workaround** - use **Reference -> Precision** (`"Does exactly what you write"`) with `<= 5` sheets, or **Frames -> Start frame** with your 16:9 Blueprint Sheet | Check live button price before clicking |
+| **Connected AI App (MCP) or API** *(Antigravity, Claude, ChatGPT, Cursor connected to Higgsfield MCP)* | `model: "kling_4_5_preview"`, `prompt_mode: "director"`, `medias: [{"role": "start_image", "value": "<16:9_blueprint_sheet>"}]` | **Yes (Full Broadcast Workflow)** - runs your Frame 0 Blueprint and your own shot list in Director Mode | **`1.0 cr/s`** (`480p` Draft) / **`2.5 cr/s`** (`1080p` Finalize) |
+| **Higgsfield Website (`Video -> Kling 4.5 Preview`)** | Left panel splits **Frames** (`Start frame`) and **Reference** (`@image1..10`, where the `Director / Precision` switch lives) | **Partial Workaround** - use **Frames -> Start frame** with your 16:9 Blueprint Sheet first. In **Reference**, pick **Precision** for a detailed shot list and **Director** for a short idea | Check live button price before clicking |
 | **Higgsfield Website (`Anime Studio`)** | `animation_studio_video` (guided UI) | **No** - runs the hidden prompt rewriter and auto-sheet builder (best for simple dialogue or first tries) | `1.0 cr/s` (`480p`) / `2.5 cr/s` (`1080p`) |
 
 > **Important:** Sending **one combined `16:9` Blueprint Sheet as `start_image` together with `prompt_mode: "director"`** is **only available via Higgsfield MCP or API**. You do not need to write code - connect Claude, ChatGPT, Cursor, or Antigravity to your Higgsfield account and let your AI send the request after quoting the price.
+
+### Director vs. Precision: What We Tested (Dec 31, 2026)
+
+Same 6-second, 4-shot prompt and the same character sheet, at `480p`. We asked for cuts at 1.4s, 3.2s and 4.4s.
+
+| Setup | Mode | Cuts Landed At | Length | What It Added |
+| --- | --- | --- | --- | --- |
+| Sheet as first frame | Director | 1.42, 3.21, 4.42 | 6.0s | The ticket showed up 1 shot early |
+| Sheet as first frame | Precision | 1.42, 3.21, 4.42 | 6.0s | Nothing big |
+| Reference | Director | 0.88, 2.88, 4.00 | 6.7s | Neon signs, heavy rain, early ticket |
+| Reference | Precision | 1.67, 3.75, 5.17 | 7.0s | Early ticket, he kicked a crate |
+
+- **Using the sheet as the first frame mattered more than the mode.** That's the setup this guide uses.
+- This is only 1 clip per setup, so some of it could be luck. Draft at `480p` and check your own cuts.
+- Higgsfield's instructions for connected AI apps use `director` with a timed shot list. Their [website guide](https://higgsfield.ai/blog/kling-4-5-multi-shot-video) says to switch to Precision if Director changes your shot order.
 
 ---
 
